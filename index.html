@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valentina Vicinanza — Portfolio di design</title>
+  <meta name="description" content="Portfolio di Valentina Vicinanza, studentessa di Design all'Università di San Marino: grafica, prodotto, web e 3D.">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <!-- Bootstrap 5: griglia (container, row, col) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="container-fluid px-0">
+      <div class="row g-0 align-items-center">
+        <div class="col-6 col-lg-3"><a href="#top" class="logo">Vicinanzastudio®</a></div>
+        <div class="col-lg-6 d-none d-lg-flex justify-content-center">
+          <nav class="main-nav" aria-label="Menu principale">
+            <a href="#lavori">Lavori</a>
+            <a href="#manifesti">Manifesti</a>
+            <a href="#chi-sono">Chi sono</a>
+            <a href="#laboratorio">Laboratorio</a>
+          </nav>
+        </div>
+        <div class="col-6 col-lg-3 text-end">
+          <a href="#scrivimi" class="header-cta d-none d-lg-inline">Scrivimi</a>
+          <button type="button" class="menu-btn d-lg-none" id="menuOpen" aria-controls="mobileMenu" aria-expanded="false" aria-label="Apri il menu">
+            <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu a tutto schermo (solo telefono e tablet) -->
+  <div class="mobile-menu d-lg-none" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+    <div class="container-fluid px-0">
+      <div class="row g-0 align-items-center mobile-menu-head">
+        <div class="col-6"><a href="#top" class="logo">Vicinanzastudio®</a></div>
+        <div class="col-6 text-end">
+          <button type="button" class="menu-btn" id="menuClose" aria-label="Chiudi il menu">
+            <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M5 5l12 12M17 5L5 17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <nav class="row g-0" aria-label="Menu principale">
+        <ul class="col-12 menu-list">
+        <li><a href="#lavori" data-menu-link><span class="menu-num">01</span><span class="menu-label">Lavori</span><span class="menu-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="#manifesti" data-menu-link><span class="menu-num">02</span><span class="menu-label">Manifesti</span><span class="menu-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="#chi-sono" data-menu-link><span class="menu-num">03</span><span class="menu-label">Chi sono</span><span class="menu-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="#laboratorio" data-menu-link><span class="menu-num">04</span><span class="menu-label">Laboratorio</span><span class="menu-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="#scrivimi" data-menu-link><span class="menu-num">05</span><span class="menu-label">Scrivimi</span><span class="menu-arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+      <div class="row g-0 mobile-menu-foot">
+        <div class="col-12">
+          <a class="chip chip-accent" href="mailto:valentina.vicinanza03@gmail.com">valentina.vicinanza03@gmail.com</a>
+          <p>TikTok · Instagram</p>
+          <p class="small-print">© Valentina Vicinanza — San Marino, Rimini</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero" aria-label="Benvenuto">
+      <div class="container-fluid px-0">
+        <div class="row g-0 align-items-center">
+          <div class="col-12 col-lg-5 order-lg-first">
+            <div class="hero-text">
+              <p class="hero-intro">Sono virtuale. Le mie idee no: diventano oggetti veri.</p>
+              <h1 class="hero-title">Ogni progetto comincia da un filo. Scorri e scopri dove l’ho portato.</h1>
+
+              <div class="chips" role="group" aria-label="Da dove vuoi iniziare?">
+                <button type="button" class="chip" data-reply="idea">Proponimi un’idea</button>
+                <button type="button" class="chip" data-reply="lavori">Guarda i lavori</button>
+                <button type="button" class="chip" data-reply="brief">Mandami un brief</button>
+                <button type="button" class="chip" data-reply="metodo">Come lavoro</button>
+                <a class="chip" href="mailto:valentina.vicinanza03@gmail.com">Scrivimi — valentina.vicinanza03@gmail.com</a>
+              </div>
+
+              <div class="glass reply" aria-live="polite">
+                <span class="reply-label">Vale risponde</span>
+                <p class="reply-text" id="replyText">I lavori migliori sono qui sotto. Scegli da dove partire ↓</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-7 order-first order-lg-last">
+            <!-- Personaggio: 8 pose, cambia in base alla posizione del cursore -->
+            <div class="hero-avatar" id="heroAvatar">
+              <img src="img/hero/hero8_1.webp" alt="Vale, il personaggio di Valentina, che guarda a sinistra con la rivista Testa Bassa in mano" class="pose" width="864" height="1152">
+              <img src="img/hero/hero8_2.webp" alt="Vale che abbassa la rivista Testa Bassa e guarda verso sinistra" class="pose" width="864" height="1152">
+              <img src="img/hero/hero8_3.webp" alt="Vale al centro con le braccia lungo i fianchi" class="pose" width="864" height="1152">
+              <img src="img/hero/hero8_4.webp" alt="Vale che fa l’occhiolino" class="pose" width="864" height="1152">
+              <img src="img/hero/hero8_5.webp" alt="Vale che guarda leggermente a destra con le braccia basse" class="pose" width="864" height="1152">
+              <img src="img/hero/hero8_6.webp" alt="Vale che alza gli occhiali di sicurezza" class="pose is-active" width="864" height="1152">
+              <img src="img/hero/hero8_7.webp" alt="Vale che tiene gli occhiali con aria fiera" class="pose" width="864" height="1152">
+              <img src="img/hero/hero8_8.webp" alt="Vale che guarda a destra sollevando gli occhiali" class="pose" width="864" height="1152">
+            </div>
+          </div>
+          <div class="col-12 order-lg-last">
+            <p class="hero-footer">© Valentina Vicinanza — San Marino, Rimini</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 01 LAVORI ===================== -->
+    <section class="section section-lavori" id="lavori">
+      <div class="container-fluid px-0">
+        <div class="row g-4 align-items-end section-head">
+          <div class="col-12 col-lg-8">
+            <p class="eyebrow">01 — Lavori</p>
+            <h2 class="section-title">Ogni progetto parte da un dettaglio e finisce in un oggetto che si può toccare.</h2>
+            <div class="chips" role="group" aria-label="Filtra i lavori">
+              <button type="button" class="chip is-on" data-filter="tutti" aria-pressed="true">Tutti</button>
+              <button type="button" class="chip" data-filter="editoria" aria-pressed="false">Editoria</button>
+              <button type="button" class="chip" data-filter="comunicazione" aria-pressed="false">Comunicazione</button>
+              <button type="button" class="chip" data-filter="3d" aria-pressed="false">3D</button>
+              <button type="button" class="chip" data-filter="prodotto" aria-pressed="false">Prodotto</button>
+              <button type="button" class="chip" data-filter="geometria" aria-pressed="false">Geometria</button>
+            </div>
+          </div>
+          <div class="col-12 col-lg-4">
+            <div class="vale-says">
+              <div class="glass bubble" id="filterLine">Questi sono i miei preferiti.</div>
+              <img src="img/testa-vale.jpg" alt="Faccina di Vale che fa l’occhiolino" class="vale-head" width="368" height="368">
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 works" id="works">
+          <div class="col-12 work" data-cat="editoria">
+            <a href="progetto-testa-bassa.html" class="work-card work-wide">
+              <div class="row g-4 align-items-center">
+                <div class="col-12 col-md-6">
+                  <div class="work-img contain"><img src="img/progetti/testa-bassa.jpg" alt="Copertina della rivista Testa Bassa: un calciatore in mezzatinta con i dati della preparazione fisica" width="1200" height="1694"></div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <div class="work-body">
+                    <div class="tags"><span class="tag">Editoria</span><span class="tag">Comunicazione 2</span></div>
+                    <h3>Testa Bassa</h3>
+                    <p>Rivista trimestrale sulla preparazione fisica nel calcio: concept, naming, payoff, colori e struttura, fino alla copertina.</p>
+                    <span class="chip chip-solid">Apri il progetto →</span>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="col-12 col-md-6 work" data-cat="comunicazione">
+            <a href="progetto-ghost-tonic.html" class="work-card">
+              <div class="work-img contain"><img src="img/progetti/ghost-tonic.jpg" alt="Cofanetto Ghost &amp; Tonic aperto con drink e giochi da tavolo" width="900" height="1200"></div>
+              <div class="work-foot"><div><h3>Ghost &amp; Tonic</h3><p>Brand e cofanetto nati dal fenomeno del ghosting.</p></div><span class="tag">Apri →</span></div>
+            </a>
+          </div>
+
+          <div class="col-12 col-md-6 work" data-cat="prodotto">
+            <a href="progetto-calore.html" class="work-card">
+              <div class="work-img"><img src="img/progetti/calore.jpg" alt="Una ragazza tiene tra le mani una sfera di cera blu e rossa" width="800" height="533"></div>
+              <div class="work-foot"><div><h3>Calore</h3><p>Cera e colore per rendere visibili i raggi UV.</p></div><span class="tag">Apri →</span></div>
+            </a>
+          </div>
+
+          <div class="col-12 col-md-6 work" data-cat="3d">
+            <a href="progetto-occhiali.html" class="work-card">
+              <div class="work-img"><img src="img/progetti/occhiali.jpg" alt="Render 3D di occhiali di sicurezza trasparenti con stanghette nere e ganci arancioni" width="994" height="583"></div>
+              <div class="work-foot"><div><h3>Occhiali</h3><p>Reverse engineering e modellazione 3D di occhiali reali.</p></div><span class="tag">Apri →</span></div>
+            </a>
+          </div>
+
+          <div class="col-12 col-md-6 work" data-cat="geometria">
+            <a href="progetto-ventaglio.html" class="work-card">
+              <div class="work-img"><img src="img/progetti/ventaglio.jpg" alt="Modello bianco in Forex tagliato a scaglie che forma due ventagli" width="994" height="584"></div>
+              <div class="work-foot"><div><h3>Ventaglio</h3><p>Forex a scaglie: volume, luce e pieno/vuoto.</p></div><span class="tag">Apri →</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 02 MANIFESTI ===================== -->
+    <section class="section section-manifesti" id="manifesti">
+      <div class="container-fluid px-0">
+        <div class="row g-3 align-items-end section-head">
+          <div class="col-12 col-md-9">
+            <p class="eyebrow">02 — Manifesti e copertine</p>
+            <h2 class="section-title small">Manifesti e copertine: idee che si leggono da lontano.</h2>
+          </div>
+          <div class="col-12 col-md-3 text-md-end"><span class="meta">3 manifesti + 1 copertina</span></div>
+        </div>
+        <div class="row g-4 posters">
+          <div class="col-6 col-md-6 col-lg-3"><figure class="poster" style="--rot:-1.5deg"><div class="paper"><img src="img/manifesti/fuoco.jpg" alt="Manifesto Fuoco: fili arancioni aggrovigliati su fondo nero" width="612" height="856"></div><figcaption><span>Fuoco</span><span>01</span></figcaption></figure></div>
+          <div class="col-6 col-md-6 col-lg-3"><figure class="poster" style="--rot:1deg"><div class="paper"><img src="img/manifesti/play.jpg" alt="Manifesto Play con la scritta Don’t waste your day, drink and play" width="612" height="856"></div><figcaption><span>Play</span><span>02</span></figcaption></figure></div>
+          <div class="col-6 col-md-6 col-lg-3"><figure class="poster" style="--rot:-1deg"><div class="paper"><img src="img/manifesti/ghostare.jpg" alt="Manifesto Ghostare con lettere luminose gialle su fondo nero" width="612" height="856"></div><figcaption><span>Ghostare</span><span>03</span></figcaption></figure></div>
+          <div class="col-6 col-md-6 col-lg-3"><figure class="poster" style="--rot:1.5deg"><div class="paper"><img src="img/progetti/testa-bassa.jpg" alt="Copertina della rivista Testa Bassa" width="1200" height="1694"></div><figcaption><span>Testa Bassa</span><span>04</span></figcaption></figure></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 03 CHI SONO ===================== -->
+    <section class="section section-chi" id="chi-sono">
+      <div class="container-fluid px-0">
+        <div class="row g-5 align-items-start chi-top">
+          <div class="col-12 col-lg-7">
+            <p class="eyebrow">03 — Chi sono</p>
+            <h2 class="section-title">Sono Valentina, ho 23 anni, studio Design all’Università di San Marino.</h2>
+            <blockquote class="quote">“Il mio lavoro è rendere un’idea reale e visibile: da un pensiero a qualcosa da guardare, sfogliare o tenere in mano.”</blockquote>
+            <p class="mini-label">Chi vuoi conoscere?</p>
+            <div class="chips" role="group" aria-label="Scegli la versione">
+              <button type="button" class="chip is-on" data-who="vale" aria-pressed="true">Vale, virtuale</button>
+              <button type="button" class="chip" data-who="real" aria-pressed="false">Valentina, dal vivo</button>
+            </div>
+          </div>
+          <div class="col-12 col-md-8 col-lg-5">
+            <div class="portrait">
+              <div class="glass portrait-frame">
+                <img src="img/ritratto-vale.webp" alt="Vale, il personaggio di Valentina, che sorride" id="portraitImg"
+                     data-vale="img/ritratto-vale.webp" data-real="img/ritratto-valentina.jpg" width="984" height="1312">
+              </div>
+              <p class="glass portrait-note" id="portraitNote">Io sono la versione virtuale. Quella vera è qui accanto.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-5 chi-cols">
+          <div class="col-12 col-sm-6 col-md-4"><p class="col-label">01 — Cosa faccio</p><p>Mi muovo a 360° tra grafica, prodotto, web e 3D. Sono al secondo anno di Design all’Università di San Marino.</p></div>
+          <div class="col-12 col-sm-6 col-md-4"><p class="col-label">02 — Come lavoro</p><p>Parto da un materiale vero e mi sporco le mani. Passo dal modellino al file e ritorno, finché forma, colore e parole non dicono la stessa cosa.</p></div>
+          <div class="col-12 col-sm-6 col-md-4"><p class="col-label">03 — Cosa cerco</p><p>Uno stage o un progetto in cui imparare da chi fa questo lavoro ogni giorno, e portarci la mia curiosità.</p></div>
+        </div>
+
+        <div class="row g-4 chi-bottom">
+          <div class="col-12 col-md-6">
+            <p class="mini-label">Strumenti</p>
+            <div class="tags"><span class="tag">Illustrator</span><span class="tag">Photoshop</span><span class="tag">InDesign</span><span class="tag">Rhino</span><span class="tag">Figma</span></div>
+          </div>
+          <div class="col-12 col-md-6">
+            <dl class="facts">
+              <div><dt>Base</dt><dd>San Marino</dd></div>
+              <div><dt>Studio</dt><dd>Design, UNIRSM</dd></div>
+              <div><dt>Cerco</dt><dd>Stage e progetti</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 04 LABORATORIO ===================== -->
+    <section class="section section-lab" id="laboratorio">
+      <div class="container-fluid px-0">
+        <div class="row">
+          <div class="col-12 col-lg-10">
+            <p class="eyebrow">04 — Laboratorio</p>
+            <h2 class="section-title wide">Come nasce un lavoro, punto per punto.</h2>
+          </div>
+        </div>
+        <ol class="row g-3 steps">
+          <li class="col-12 col-sm-6 col-md-6 col-lg-3"><div class="glass step"><span class="tag">Punto 1</span><h3>Osservo</h3><p>Parto da un dettaglio: un materiale, un gesto, una parola. Lo guardo finché non diventa un’idea.</p></div></li>
+          <li class="col-12 col-sm-6 col-md-6 col-lg-3"><div class="glass step"><span class="tag">Punto 2</span><h3>Sperimento</h3><p>Provo con le mani: cera, Forex, carta, render 3D. Sbaglio presto, così sbaglio poco.</p></div></li>
+          <li class="col-12 col-sm-6 col-md-6 col-lg-3"><div class="glass step"><span class="tag">Punto 3</span><h3>Costruisco</h3><p>Dal modellino al file: forma, colore e tipografia prendono una direzione sola.</p></div></li>
+          <li class="col-12 col-sm-6 col-md-6 col-lg-3"><div class="glass step"><span class="tag">Punto 4</span><h3>Rifinisco</h3><p>Porto tutto fino all’ultimo pixel, e consegno file pronti da usare.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== 05 SCRIVIMI ===================== -->
+    <section class="section section-contact" id="scrivimi">
+      <div class="container-fluid px-0">
+        <div class="row g-5 align-items-center">
+          <div class="col-12 col-lg-7">
+            <p class="eyebrow">05 — Scrivimi</p>
+            <h2 class="contact-title">Allora, cosa creiamo insieme?</h2>
+            <p class="contact-sub">Progetti, collaborazioni, stage o anche solo due chiacchiere sul design: scrivimi, ti rispondo.</p>
+            <div class="chips">
+              <a class="chip chip-accent" href="mailto:valentina.vicinanza03@gmail.com">valentina.vicinanza03@gmail.com</a>
+              <a class="chip chip-dark" href="#" target="_blank" rel="noopener">TikTok</a>
+              <a class="chip chip-dark" href="#" target="_blank" rel="noopener">Instagram</a>
+            </div>
+          </div>
+          <div class="col-12 col-lg-5">
+            <div class="wave">
+              <p class="glass wave-bubble">Ciao! A presto 👋</p>
+              <video src="img/vale-saluta.mp4" poster="img/vale-saluta-poster.jpg" autoplay muted loop playsinline
+                     aria-label="Vale che saluta con la mano" width="360" height="640"></video>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-fluid px-0">
+      <div class="row g-2 align-items-center">
+        <div class="col-12 col-md-4 text-center text-md-start"><span>Vicinanzastudio®</span></div>
+        <div class="col-12 col-md-4 text-center"><span>© Valentina Vicinanza — San Marino, Rimini</span></div>
+        <div class="col-12 col-md-4 text-center text-md-end"><a href="#top">Torna su ↑</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
